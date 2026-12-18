@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 616 250">
+<title>DotBot Arcade</title>
+<defs>
+ <linearGradient id="ice" x2="0" y2="1">
+ <stop stop-color="#fff"/><stop offset=".48" stop-color="#f7fbff"/><stop offset=".54" stop-color="#d9e8fb"/><stop offset="1" stop-color="#98c7f5"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1">
+ <stop stop-color="#fff19a"/><stop offset=".43" stop-color="#ffd149"/><stop offset=".5" stop-color="#ffc22c"/><stop offset="1" stop-color="#ff870c"/></linearGradient>
+ <path id="D" d="M0 0H65L88 22V82L65 104H0ZM30 25V79H51L58 72V32L51 25Z"/>
+ <path id="O" d="M20 0H69L89 20V84L69 104H20L0 84V20ZM36 25L30 31V73L36 79H53L59 73V31L53 25Z"/>
+ <path id="T" d="M0 0H88V26H59V104H29V26H0Z"/>
+ <path id="B" d="M0 0H70L87 17V39L75 51L89 64V86L71 104H0ZM30 22V41H53L58 36V27L53 22ZM30 62V82H54L59 77V67L54 62Z"/>
+ <path id="A" d="M0 104V21L21 0H68L89 21V104H59V79H30V104ZM30 55H59V31L53 25H36L30 31Z"/>
+ <path id="R" d="M0 0H70L88 18V54L72 70L93 104H58L41 74H30V104H0ZM30 25V50H53L59 44V31L53 25Z"/>
+ <path id="C" d="M20 0H70L89 19V39H59V31L53 25H36L30 31V73L36 79H53L59 73V65H89V85L70 104H20L0 84V20Z"/>
+ <path id="E" d="M0 0H86V24H30V40H78V63H30V80H86V104H0Z"/>
+ <g id="first"><use xlink:href="#D"/><use xlink:href="#O" x="97"/><use xlink:href="#T" x="195"/><use xlink:href="#B" x="292"/><use xlink:href="#O" x="390"/><use xlink:href="#T" x="488"/></g>
+ <g id="second"><use xlink:href="#A"/><use xlink:href="#R" x="98"/><use xlink:href="#C" x="196"/><use xlink:href="#A" x="294"/><use xlink:href="#D" x="392"/><use xlink:href="#E" x="489"/></g>
+</defs>
+<g transform="translate(34 6) skewX(-7)" fill-rule="evenodd" stroke-linejoin="round">
+ <g stroke="#051020" stroke-width="9"><use xlink:href="#first" y="8" fill="#164288"/><use xlink:href="#second" y="130" fill="#943307"/></g>
+ <use xlink:href="#first" y="7" fill="#245689" stroke="#245689" stroke-width="3"/>
+ <use xlink:href="#first" fill="url(#ice)" stroke="#f8fcff" stroke-width="2"/>
+ <use xlink:href="#second" y="129" fill="#af420c" stroke="#af420c" stroke-width="3"/>
+ <use xlink:href="#second" y="121" fill="url(#sun)" stroke="#ffdf78" stroke-width="2"/>
+</g></svg>
