@@ -90,7 +90,7 @@ function win(){
   pose('point');
   $('step').textContent='Solved!';
   $('speech').textContent='ROBOT! You cracked it! Come play the full game with me.';
-  $('card').innerHTML='<a id="download" href="https://apps.apple.com/gb/app/dotbot-learn-morse-code/id6819235842">Get DotBot on the App Store</a><h2 id="status" class="good">ROBOT</h2><button id="restart">Play again</button>';
+  $('card').innerHTML='<a id="download" href="https://apps.apple.com/app/apple-store/id6819235842?pt=128552694&amp;ct=DotBot%20Website&amp;mt=8">Get DotBot on the App Store</a><h2 id="status" class="good">ROBOT</h2><button id="restart">Play again</button>';
   $('restart').onclick=()=>{index=0;show('learn');$('play').focus()};
   $('download').focus();
 }
