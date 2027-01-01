@@ -1,8 +1,10 @@
 @font-face{font-family:"Plus Jakarta Sans";src:url("/assets/studio/PlusJakartaSans.ttf") format("truetype");font-weight:200 800;font-display:swap}
 *{box-sizing:border-box}
 body{margin:0;background:#121c2b;color:#141925;font:500 16px/1.35 "Plus Jakarta Sans",system-ui,sans-serif;text-align:center}
-main{width:min(100%,430px);margin:auto;min-height:100vh;min-height:100svh;background:linear-gradient(#342b43,#121c2b 82%);padding:6px 4% 18px;padding-inline:min(4%,17px)}
-#back{display:flex;align-items:center;gap:7px;width:fit-content;min-height:44px;margin:0 0 8px 4px;color:#f4f7ff;font-size:15px;font-weight:650;text-decoration:none}
+/* Centre Back at 76% of the viewport, allowing for half its target and bottom padding. */
+main{width:min(100%,430px);margin:auto;min-height:calc(76vh + 38px);min-height:calc(76dvh + 38px);display:flex;flex-direction:column;background:linear-gradient(#342b43,#121c2b 82%);padding:18px 4%;padding-top:clamp(12px,4dvh,38px);padding-bottom:calc(16px + env(safe-area-inset-bottom,0px));padding-inline:min(4%,17px)}
+main>*{flex:none}
+#back{display:flex;align-items:center;gap:7px;width:fit-content;min-height:44px;margin:auto auto 0;padding:0 12px;color:#f4f7ff;font-size:15px;font-weight:650;text-decoration:none}
 #back:hover{text-decoration:underline}
 #back:focus-visible{outline-color:#ffdb78}
 header,#tiles,.marks,.slots{display:flex;align-items:center;justify-content:space-between;gap:8px}
@@ -16,7 +18,7 @@ h1{font-size:21px;font-weight:750;letter-spacing:-.04em;margin:0}
 #radar.happy #rob{animation:jump .52s ease-out 2}
 #radar.won{width:clamp(130px,28vh,250px);margin-bottom:0;border:0;background:none;box-shadow:none}
 #radar.won #rob{width:100%;height:100%}
-#card{display:grid;gap:10px;background:#f4f2f8;border-radius:20px;padding:20px 16px;justify-items:center}
+#card{margin-bottom:20px;display:grid;gap:10px;background:#f4f2f8;border-radius:20px;padding:20px 16px;justify-items:center}
 h2,p{margin:0}
 h2,button,#download,.slots{font-family:inherit;font-weight:800}
 h2{font-size:25px}
@@ -41,5 +43,7 @@ button:disabled{opacity:.44;cursor:default}
 #help{font-size:14px;color:#55535c}
 .good{color:#126a42}
 @keyframes jump{50%{transform:translateY(-9%) rotate(6deg)}}
-@media(max-height:700px){main{padding-top:0}#back{margin-bottom:2px}header{margin-bottom:9px}#card{padding:12px;gap:7px}#radar{margin:14px auto 7px;width:110px}#speech{font-size:15px}.letter{font-size:42px}#play.round{width:48px;height:48px;font-size:26px}}
+@media(max-height:760px){main{padding-top:12px}}
+@media(max-height:700px){main{padding-top:6px}header{margin-bottom:9px}#card{padding:12px;gap:7px}#radar{margin:14px auto 7px;width:110px}#speech{font-size:15px}.letter{font-size:42px}#play.round{width:48px;height:48px;font-size:26px}}
+@media(max-height:500px){#radar{width:96px}}
 @media(prefers-reduced-motion:reduce){*,*:before{animation:none!important}}
