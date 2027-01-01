@@ -135,7 +135,6 @@ async function play(){
       if(run!==generation)return;
       const now=audio.currentTime;
       const active=pulses.findIndex(([start,end])=>now>=start&&now<end);
-      $('radar').classList.toggle('lit',active>=0);
       marks.forEach((m,i)=>m.classList.toggle('on',i===active));
       if(now<t-3*unit)return requestAnimationFrame(animate);
       heard=true;
@@ -149,7 +148,7 @@ async function play(){
         $('play').textContent='↻';
         $('play').setAttribute('aria-label','Replay signal');
       }
-      $('play').focus({preventScroll:true});
+      if(document.activeElement!==$('back')) $('play').focus({preventScroll:true});
     };
     animate();
   }catch{
@@ -162,11 +161,19 @@ async function play(){
     $('speech').textContent='Sound unavailable. Enable audio and tap play again.';
   }
 }
-window.addEventListener('pagehide',()=>{
+function stopSignal(){
   generation++;
-  audio?.close();
+  audio?.close().catch(()=>{});
   audio=null;
-  if(busy){busy=false;update();$('radar').classList.remove('lit')}
+  if(!busy)return;
+  busy=false;
+  document.querySelectorAll('.mark.on').forEach(mark=>mark.classList.remove('on'));
+  if(stage!=='learn') $('status').textContent=heard?'What did you hear?':'Press play';
+  update();
+}
+$('back').addEventListener('click',event=>{
+  if(!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey) stopSignal();
 });
+window.addEventListener('pagehide',stopSignal);
 index=0;
 show('learn');
