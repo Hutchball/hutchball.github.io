@@ -12,7 +12,7 @@
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="assets/favicon.png" sizes="512x512" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=studio-2">
+  <link rel="stylesheet" href="style.css?v=explore-1">
 
 <link rel="canonical" href="https://cakesquared.co.uk/brain-dump.html">
 <meta property="og:type" content="website">
@@ -37,8 +37,9 @@
       </a>
       <nav class="topbar-nav" aria-label="Page actions">
         <a class="nav-link" href="#overview">Overview</a>
+        <a class="nav-link" href="#screens">Screens</a>
+        <a class="nav-link" href="#support">Support</a>
         <a class="nav-link" href="#privacy">Privacy</a>
-        <a class="nav-link" href="mailto:support@cakesquared.co.uk">Support</a>
       </nav>
     </header>
     <nav class="footer-meta breadcrumbs" aria-label="Breadcrumb"><a href="https://cakesquared.co.uk/">Cake Squared</a> <span aria-hidden="true">/</span> <a href="https://cakesquared.co.uk/apps/">Apps</a> <span aria-hidden="true">/</span> <span aria-current="page">BrainDump</span></nav>
@@ -55,7 +56,7 @@
             <span class="feature-chip">Reminders</span>
           </div>
           <div class="detail-actions">
-            <a class="cta-primary" href="https://apps.apple.com/app/apple-store/id6759315059?pt=128552694&amp;ct=BrainDump%20Website&amp;mt=8" target="_blank" rel="noopener">Download on the App Store ↗</a>
+            <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6759315059?pt=128552694&amp;ct=BrainDump%20Website&amp;mt=8" target="_blank" rel="noopener" aria-label="Download BrainDump on the App Store"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="160" height="53"></a>
             <a class="ghost-pill" href="mailto:support@cakesquared.co.uk">Get support</a>
           </div>
         </div>
@@ -68,18 +69,18 @@
     </section>
 
     <section id="overview" class="feature-grid">
-      <article class="feature-card reveal" style="--d:2"><h2>Type it or say it</h2><p>Tap + to type. Hold + to speak, then release to save the text. Voice capture needs on-device speech recognition for your language.</p></article>
-      <article class="feature-card reveal" style="--d:3"><h2>Find it on the sphere</h2><p>Each thought becomes a tile. Spin the sphere to rediscover it, or open Unsorted to organise your ideas. On iPhone, you can also share a photo to BrainDump with a note.</p></article>
-      <article class="feature-card reveal" style="--d:4"><h2>Remember the small things</h2><p>Tap the bell on a To do tile to set a reminder. Overdue tiles glow amber. You can also browse, sort and tick off tasks on Apple Watch.</p></article>
-      <article class="feature-card reveal" style="--d:5"><h2>Start with 25 active tiles</h2><p>Complete or delete a thought to free up space. Pro gives you unlimited active tiles. Optional iCloud sync keeps your tiles together across supported devices.</p></article>
+      <article class="feature-card reveal" style="--d:2"><span class="feature-kicker">01</span><h2>Type it or say it</h2><p>Tap + to type. Hold + to speak, then release to save the text. Voice capture needs on-device speech recognition for your language.</p></article>
+      <article class="feature-card reveal" style="--d:3"><span class="feature-kicker">02</span><h2>Find it on the sphere</h2><p>Each thought becomes a tile. Spin the sphere to rediscover it, or open Unsorted to organise your ideas. On iPhone, you can also share a photo to BrainDump with a note.</p></article>
+      <article class="feature-card reveal" style="--d:4"><span class="feature-kicker">03</span><h2>Remember the small things</h2><p>Tap the bell on a To do tile to set a reminder. Overdue tiles glow amber. You can also browse, sort and tick off tasks on Apple Watch.</p></article>
+      <article class="feature-card reveal" style="--d:5"><span class="feature-kicker">04</span><h2>Start with 25 active tiles</h2><p>Complete or delete a thought to free up space. Pro gives you unlimited active tiles. Optional iCloud sync keeps your tiles together across supported devices.</p></article>
     </section>
 
-    <section class="showcase" aria-labelledby="screenshots-heading">
+    <section id="screens" class="showcase" aria-labelledby="screenshots-heading">
       <div class="showcase-heading">
         <div><span class="eyebrow">Inside BrainDump · 8 screens</span><h2 id="screenshots-heading">From a thought to a tile</h2></div>
         <p>See how a photo, a shopping reminder or a film recommendation finds a place on the sphere.</p>
       </div>
-      <div class="screenshot-rail" style="grid-auto-columns:min(78%,clamp(264px,21vw,300px))" tabindex="0" role="region" aria-label="BrainDump screenshots, scroll to see all 8">
+      <div class="screenshot-rail" tabindex="0" role="region" aria-label="BrainDump screenshots, scroll to see all 8">
         <figure class="screenshot-card"><img src="assets/brain-dump/brain-dump-store-01-f8b165cd.webp" alt="A collection of colourful thought tiles on the BrainDump sphere" width="600" height="1304" loading="lazy" decoding="async"><figcaption>Explore the sphere</figcaption></figure>
         <figure class="screenshot-card"><img src="assets/brain-dump/brain-dump-store-02-4ba1fb5c.webp" alt="The iPhone share sheet with BrainDump as a destination" width="600" height="1304" loading="lazy" decoding="async"><figcaption>Share from Photos</figcaption></figure>
         <figure class="screenshot-card"><img src="assets/brain-dump/brain-dump-store-03-7f6863a1.webp" alt="A shared photo and the option to add a thought in BrainDump" width="600" height="1304" loading="lazy" decoding="async"><figcaption>Save a photo</figcaption></figure>
@@ -91,7 +92,7 @@
       </div>
     </section>
 
-    <section class="support-grid">
+    <section id="support" class="support-grid" aria-label="Help and support">
       <article class="support-card reveal" style="--d:5">
         <h2>Support</h2>
         <p>Email <a href="mailto:support@cakesquared.co.uk">support@cakesquared.co.uk</a> for help or bug reports.</p>
@@ -114,15 +115,18 @@
       </ul>
     </section>
 
+    <nav class="related" aria-label="More Cake Squared apps">
+      <strong>More apps</strong><a href="/app-track.html">AppTrack.er</a><a href="/wage-watcher.html">WageWatcher</a><a href="/apps/">All apps →</a>
+    </nav>
+
     <footer class="footer-card reveal" style="--d:8">
       <div>
         <p>&copy; 2026 CakeSquared</p>
         <div class="footer-meta">
-          <a href="/apps/">Explore all apps</a>
-          <a href="/app-track.html">Plan an app with AppTrack.er</a>
+          <a href="/">Home</a>
           <a href="privacy-policy.html">Privacy Policy</a>
           <a href="mailto:support@cakesquared.co.uk">Support</a>
-
+          <a href="https://apps.apple.com/app/apple-store/id6759315059?pt=128552694&amp;ct=BrainDump%20Website&amp;mt=8" target="_blank" rel="noopener">App Store listing</a>
         </div>
       </div>
     </footer>

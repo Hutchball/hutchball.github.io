@@ -26,9 +26,9 @@ header a:hover{text-decoration:underline}
 .app h2{font-size:clamp(1.32rem,4vw,1.9rem);line-height:1.14;letter-spacing:-.04em;margin:0}
 .subtitle{color:var(--accent);font-size:.875rem;margin-top:5px}
 .app p{margin:0;flex:1;color:#dce3f0}
-.actions{flex-wrap:wrap;gap:6px 20px}
-.store{padding:11px 14px;border-radius:12px;background:var(--accent);color:#121c2b;text-decoration:none;font-size:.875rem;font-weight:750;min-height:48px}
-.store:hover{filter:brightness(1.08)}
+.actions{flex-wrap:wrap;gap:14px 20px}
+.store img{display:block;width:160px;height:auto}
+footer a{min-width:44px}
 .details{font-weight:600;font-size:.9rem}
 footer{border-top:1px solid var(--line);margin-top:36px;padding:24px 0;color:var(--soft);font-size:.88rem}
 footer img{vertical-align:middle;margin-right:10px}

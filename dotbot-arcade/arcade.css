@@ -30,8 +30,10 @@ h1 img{width:100%;height:auto;filter:drop-shadow(0 5px 15px #031122b0)}
 .line{font-size:clamp(21px,1.95vw,32px);line-height:1.34;font-weight:750;letter-spacing:-.035em;text-shadow:0 2px 10px #010714}
 .line span{font-weight:500;color:#cedcf0}
 .offer{width:max-content;margin-top:29px;text-align:center;pointer-events:auto}
-.download{min-height:64px;gap:11px;justify-content:center;border-radius:15px;padding:8px 25px;font-size:clamp(17px,1.36vw,21px);letter-spacing:-.035em;font-weight:750;background:linear-gradient(#ffdb72,#ffb527);color:#100f0a;border:1px solid #ffda82;box-shadow:0 3px 0 #b25d0d,0 6px 35px #ff99002b;transition:transform .16s}
-.download svg{width:29px;height:29px}
+
+
+.download{width:160px;margin-inline:auto}
+.download img{width:100%;height:auto}
 small{display:block;color:var(--muted);font-size:14px;margin-top:15px}
 small span{margin:0 4px}
 .movies{padding:27px 0 45px}
@@ -48,9 +50,9 @@ h2{font-weight:750;font-size:clamp(25px,2.15vw,36px);letter-spacing:-.045em}
 .duration{right:14px;top:14px;font-weight:650;font-size:13px;background:#02060ac2;padding:4px 8px;border-radius:6px;font-variant-numeric:tabular-nums}
 .movie-label{bottom:9%;left:5.7%;gap:12px;font-size:clamp(19px,1.65vw,29px);letter-spacing:-.035em;font-weight:720}
 .movie .disc{background:#0409128c;color:white;border:1.5px solid #fff;width:40px;height:40px}
-footer{justify-content:space-between;border-top:1px solid #1e2938;color:#a9b6c7;font-size:14px;padding:16px 0 24px}
-footer a{padding:12px 0}
-@media(hover:hover){nav>*:hover,footer a:hover{color:var(--gold)}.movie:hover img{transform:scale(1.04)}.trailer:hover,.movie:hover .disc{background:#fff;color:var(--ink)}.trailer:hover .disc{background:var(--ink);color:white}.download:hover{transform:translateY(-2px);filter:brightness(1.06)}}
+footer{flex-wrap:wrap;gap:0 16px;justify-content:space-between;border-top:1px solid #1e2938;color:#a9b6c7;font-size:14px;padding:16px 0 24px}
+footer a{padding:12px 0;min-height:44px}
+@media(hover:hover){nav>*:hover,footer a:hover{color:var(--gold)}.movie:hover img{transform:scale(1.04)}.trailer:hover,.movie:hover .disc{background:#fff;color:var(--ink)}.trailer:hover .disc{background:var(--ink);color:white}}
 html:has(dialog[open]){overflow:hidden}
 dialog{padding:0;border:1px solid #374152;background:#0a111e;border-radius:20px;color:white;margin:auto;width:min(94vw,440px,calc((100dvh - 155px)*.5625));min-width:min(260px,93vw);max-height:98dvh}
 dialog::backdrop{background:#01040ae8;backdrop-filter:blur(12px)}
@@ -63,7 +65,7 @@ dialog p{padding:12px 16px;color:#ced9e9;font-size:14px;line-height:1.35}
 @media(min-width:1921px){.art{--fade:transparent}}
 @media(max-width:1040px){
  .wrap{width:90%}.hero{min-height:535px}.art{width:67%}.art img{object-fit:fill}.art picture{height:auto;position:absolute;top:50%;transform:translateY(-50%);aspect-ratio:1.5;mask-image:linear-gradient(90deg,transparent,black 28%),linear-gradient(0deg,transparent,#000 19%,#000 88%,transparent);mask-composite:intersect}
- .download{padding:8px 16px;min-height:56px;font-size:16px}.line{font-size:2.2vw}.movie-label{font-size:18px;gap:8px}.movie .disc{width:32px;height:32px}.trailer{bottom:15%}.bar{height:74px}
+ .line{font-size:2.2vw}.movie-label{font-size:18px;gap:8px}.movie .disc{width:32px;height:32px}.trailer{bottom:15%}.bar{height:74px}
 }
 @media(max-width:760px){
  .wrap{width:89.5%}.bar{height:60px}.brand{font-size:23px;gap:5px;letter-spacing:-1px}.brand img{width:33px;height:auto}
@@ -77,14 +79,14 @@ dialog p{padding:12px 16px;color:#ced9e9;font-size:14px;line-height:1.35}
  .hero-copy{margin-top:-3vw;text-align:center;position:relative}
  h1{width:min(78%,330px);margin:0 auto 12px}
  .line{font-size:clamp(17px,4.85vw,23px);line-height:1.32}
- .offer{margin:20px auto 0;max-width:100%}.download{width:min(88vw,365px);gap:7px;font-size:clamp(15px,4.4vw,18px);padding:8px 4px}
- .download svg{width:25px}small{margin-top:12px;font-size:13px}
+ .offer{margin:20px auto 0;max-width:100%}
+ small{margin-top:14px;font-size:13px}
  .movies{padding:34px 0 26px}.heading{gap:10px;margin-bottom:17px}.heading svg{width:24px;height:24px}
  .row{grid-template-columns:1fr;gap:16px}.movie{width:100%;aspect-ratio:1.8}.movie-label{font-size:22px;gap:12px}.movie .disc{width:38px;height:38px}
 }
-@media(max-width:365px){nav{gap:13px}nav svg{display:none}.download{letter-spacing:-.04em}.movies{padding-top:26px}.heading h2{font-size:22px}}
+@media(max-width:365px){nav{gap:13px}nav svg{display:none}.movies{padding-top:26px}.heading h2{font-size:22px}}
 @media(max-height:520px) and (orientation:landscape){dialog{width:min(92vw,570px);max-height:96dvh;min-width:0}dialog[open]{display:grid;grid-template-columns:52% 48%;grid-template-rows:auto 1fr}.screen{grid-row:1/3;grid-column:1;width:100%;height:92dvh;aspect-ratio:auto}.screen video{height:100%;aspect-ratio:auto}.top{grid-column:2}dialog p{grid-column:2}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.movie:hover img,.download:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.movie:hover img{transform:none}}
 /* Keep the cover and offer side by side in a short landscape viewport. */
 @media(max-height:520px) and (orientation:landscape) and (min-width:540px){
  .wrap{width:92%}.bar{height:50px}.brand{font-size:22px}.brand img{width:30px}nav>*{font-size:14px}
@@ -95,8 +97,8 @@ dialog p{padding:12px 16px;color:#ced9e9;font-size:14px;line-height:1.35}
  .trailer{left:58%;bottom:10%;padding:7px 15px 7px 8px;font-size:14px;gap:7px}
  .disc{width:30px;height:30px}h1{width:min(40%,73svh);margin:0 0 8px}
  .line{font-size:clamp(14px,1.95vw,19px)}
- .offer{margin:12px 0 0}.download{width:auto;padding:5px 11px;font-size:clamp(13px,1.95vw,16px);min-height:44px;gap:6px}.download svg{width:21px}
- small{font-size:12px;margin-top:9px}
+ .offer{margin:14px 0 0}
+ small{font-size:12px;margin-top:14px}
 }
 @media(min-width:761px){.art{z-index:0}.hero-copy{position:relative}.hero:after{z-index:0}.hero-copy,.art .trailer{z-index:1}}
 @media(max-width:760px){.art{z-index:auto}}
