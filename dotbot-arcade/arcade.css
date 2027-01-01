@@ -107,3 +107,6 @@ dialog p{padding:12px 16px;color:#ced9e9;font-size:14px;line-height:1.35}
  .row{grid-template-columns:repeat(3,1fr);gap:9px}.movie{aspect-ratio:1.15;border-radius:12px}
  .movie-label{font-size:15px;gap:6px;left:5%}.movie .disc{width:25px;height:25px}.duration{font-size:11px;top:6px;right:6px}
 }
+
+.pixel-play{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;font-size:16px;color:var(--gold);font-weight:650;text-decoration:underline;text-underline-offset:4px}
+.pixel-play:hover{color:white}
